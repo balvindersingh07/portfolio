@@ -170,6 +170,15 @@ img{ inline-size:100%; block-size:auto; }
 /* ====================================================================== */
 .skills-grid{ display:grid; grid-template-columns:repeat(auto-fit, minmax(150px, 1fr)); gap:16px; }
 
+/* NEW: subtitle style for skills sections */
+.skills-subtitle{
+  margin:1.6rem 0 .8rem;
+  color:#dfe8ff;
+  font-family:var(--font-display), serif;
+  font-style:italic; font-weight:700; letter-spacing:.12em;
+  text-transform:uppercase; opacity:.95;
+}
+
 .skill-pill{
   position:relative;
   display:inline-flex; align-items:center; gap:10px;
@@ -299,6 +308,16 @@ footer{ background:rgba(0,0,0,.45); color:#e6eeff; padding:22px 0; text-align:ce
 img[onerror]{ background:#f3f4f6; }
 .progress{ background:rgba(0,0,0,.08); }
 .progress-bar{ transition:width .4s ease; }
+
+/* ====================================================================== */
+/* ==================== PROJECTS: hide header images ==================== */
+/* ====================================================================== */
+#projects .card.project-card > .card-img-top{
+  display:none !important;          /* remove the grey/alt image band */
+}
+#projects .card.project-card .card-body{
+  padding-top:1.25rem;              /* tighten spacing after image removal */
+}
 
 /* ===== CONTACT section overrides (place at END) ===== */
 
